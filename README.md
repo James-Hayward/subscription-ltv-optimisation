@@ -1,7 +1,7 @@
 Subscription Growth & 6-Month LTV Optimisation Engine
 
 An end-to-end data science, SQL warehousing, and statistical experimentation project evaluating user acquisition unit economics, early behavioural conversion drivers, and 6-month Lifetime Value (LTV) across a simulated cohort of 10,000 freemium users.
-📊 Live Executive Dashboard: View Interactive Looker Studio Report https://datastudio.google.com/reporting/814a26f6-c75b-4e13-914e-419e3d602746
+📊 Live Executive Dashboard: [View Interactive Looker Studio Report](https://datastudio.google.com/s/v6F_7XWT1m4)
 
 Business Problem & Objectives
 
